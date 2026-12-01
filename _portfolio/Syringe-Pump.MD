@@ -2,12 +2,12 @@
 title: "Syringe Pump"
 excerpt: "An automated syringe pump capable of creating a steady volumetric flow rate of 1.0 mL/min from a source syringe of either 10 mL or 20 mL."
 header:
-  image: /assets/img/Syringe-Pump-Real.png
-  teaser: /assets/img/Syringe Pump Render.png
+  image: /assets/img/syringe/Syringe-Pump-Real.png
+  teaser: /assets/img/syringe/Syringe Pump Render.png
 gallery:
-  - image_path: /assets/img/Syringe Pump Mount.jpg
-  - image_path: /assets/img/Syringe Pump Open.png
-  - image_path: /assets/img/Syringe Pump Wiring.png
+  - image_path: /assets/img/syringe/Syringe Pump Mount.jpg
+  - image_path: /assets/img/syringe/Syringe Pump Open.png
+  - image_path: /assets/img/syringe/Syringe Pump Wiring.png
 
 # Table of Conents
 toc: true
