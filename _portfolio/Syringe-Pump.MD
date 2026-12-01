@@ -82,4 +82,4 @@ Note: LCD screen is pictured in the model and images but has no function due to 
 
 # Image Gallery
 
-{% include gallery caption="Syringe Pump" %}
+{% include gallery caption="" %}
