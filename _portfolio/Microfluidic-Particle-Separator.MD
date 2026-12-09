@@ -62,4 +62,4 @@ This part was modeled using resin printing because they have the narrowest toler
 
 
 # Video of Device
-![](https://youtu.be/M__RDhz1Wy8)
+[![]()](/assets/img/uFluidic/Video.mp4)
