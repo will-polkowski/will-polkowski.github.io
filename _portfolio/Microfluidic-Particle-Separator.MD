@@ -49,12 +49,14 @@ The snake was set at the YPFF value that corresponds with a particle with a diam
 
 The width that corresponded to this maximum separation was 11.4 mm. The snake segment was then extended close to the outlets so that the particles wouldn’t revert to their PFF positions, but also not all the way to the outlets so that the pressure could readjust. The thickness of the snake was set at 1 mm. This was risky because typically a 1.5 mm minimum is required between channels for bonding but done anyway in order to achieve more separation between the particles. One critical component to this design is the triple syringe pump that allows for precise volumetric exit flow of the outlets. These outputs were set to correspond to the percentage of total fluid volume that would be exiting through each of the outlets. 
     
-![](/assets/img/uFluidic/Outlet Flow.jpg)
+![](/assets/img/uFluidic/Outlet Flow.JPG)
 
   
 # Instructions
 
 This device was created by designing a mold out of resin and then using that to make the final product out of PDMS. To create this part using resin, there were some careful considerations that had to be taken into account. First of all, since the resin component acted as a mold, the microfluidic device had to be modeled negatively. This meant that instead of making a cut into the mold to create the channels, the channels were extruded outward so that there was a cut in the final product. Additionally, to ensure a smooth resolution along the channels, the mold was printed parallel to the print bed so that the base of the channels was all on the same layer. This is important because even though resin printing has great resolution, the bottom of the part must sit perfectly flat to bond with the glass slide. Once the part had been printing, the cleaning process also needed to be specific to prevent creating disturbances on the surfaces of the channels. All of the uncured resin needed to be removed using an Isopropyl Alcohol wash. The device could not be rubbed with a paper towel to assist in resin removal, or it would scratch the surface. However, the wash time couldn’t exceed 15 minutes either otherwise the mold would absorb some of the IPA. The mold then needed to be tipped and tried to remove and dry the IPA for at least 30 minutes. Once the IPA had dried, the part needed to be UV cured for no more than 1 minute. If the part were to be cured for too long after this, then there would be too much warping that would affect the channel dimensions. 
+
+![](/assets/img/uFluidic/Mold_Table.JPG)
 
   
 # Discussion
@@ -65,4 +67,4 @@ This part was modeled using resin printing because they have the narrowest toler
   
 # Image Gallery 
 
-{% include gallery caption="In order (left to right, top to bottom): Final Iteration Pliers, Final Iteration Jaws, Dovetail Test 1, Dovetail Test 2, and Iteration 1 Pliers" %}
+{% include gallery caption="" %}
