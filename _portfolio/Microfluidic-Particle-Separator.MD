@@ -52,12 +52,14 @@ The width that corresponded to this maximum separation was 11.4 mm. The snake se
 
 This device was created by designing a mold out of resin and then using that to make the final product out of PDMS. To create this part using resin, there were some careful considerations that had to be taken into account. First of all, since the resin component acted as a mold, the microfluidic device had to be modeled negatively. This meant that instead of making a cut into the mold to create the channels, the channels were extruded outward so that there was a cut in the final product. Additionally, to ensure a smooth resolution along the channels, the mold was printed parallel to the print bed so that the base of the channels was all on the same layer. This is important because even though resin printing has great resolution, the bottom of the part must sit perfectly flat to bond with the glass slide. Once the part had been printing, the cleaning process also needed to be specific to prevent creating disturbances on the surfaces of the channels. All of the uncured resin needed to be removed using an Isopropyl Alcohol wash. The device could not be rubbed with a paper towel to assist in resin removal, or it would scratch the surface. However, the wash time couldn’t exceed 15 minutes either otherwise the mold would absorb some of the IPA. The mold then needed to be tipped and tried to remove and dry the IPA for at least 30 minutes. Once the IPA had dried, the part needed to be UV cured for no more than 1 minute. If the part were to be cured for too long after this, then there would be too much warping that would affect the channel dimensions. 
 
-![](/assets/img/uFluidic/Mold_Table.JPG)
+![Plasma treating process](/assets/img/uFluidic/Plamsa-Treating-Image.jpg)
 
   
 # Discussion
 This part was modeled using resin printing because they have the narrowest tolerances of any additive manufacturing techniques. Because of how precise all the channel dimensions needed to be for this part to function, this print would not be feasible using other additive manufacturing techniques. It was modeled using parametric modeling so that the particle size ranges could be updated and the model would automatically adjust the snake and outlet locations to accommodate for this, making it easy to redesign. The device could also be scaled up by attaching it to a larger slide. This would allow for an increase in width and length of the broad section which could create greater separation as well. The lower limit on the particle sizes that can be separated using this approach is determined by the resolution of the resin printer. Since more separation occurs with narrower pinch sections and heights, these values should be close to the size of the largest particle. While the resin printer is detailed, it has a minimum z height of 25 microns, and a minimum pixel size (x and y) of 50 microns (although using different slicing settings this can be decreased to 25). Particles that are smaller than this will be harder to separate. 
 
-  
+![](/assets/img/uFluidic/Mold_Table.JPG)
+
+
 # Video of Device
 ![](/assets/img/uFluidic/Video.mp4)
