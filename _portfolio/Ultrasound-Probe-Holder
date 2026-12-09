@@ -20,72 +20,18 @@ toc_icon: bars
 ---
 
   
-# Overview 
-Many FFF designs contain multiple components with moving parts. While these parts can be printed separately and put together afterwards using fasteners or part geometry, sometimes these designs can be printed in a single print. These designs are called print-in-place models, and they are much easier to fabricate because they don't require any assembly after they're printed. Print-in-place designs are created by designing a single assembly with interlocking joints and then printing the assembly in such a way that the components remain stationary until they are removed from the build plate. Print-in-place designs have many cosmetic and practical uses (see examples below). Generally, print-in-place designs work better for materials with similar mechanical properties and surface tensions because they adhere to each other better. However, by using intentional part geometry, multi-material objects can be printed in place.  
+#Background
+Ellie is a nurse at Vanderbilt University Medical Center who doesn’t have a left hand, but she hasn’t let that stop her from having a successful nursing career. However, there is one task that has given her some trouble. Nurses can use an ultrasound machine to locate veins when running IVs, and it can make it easier to find a good vein. However, doing this requires one hand to hold the ultrasound probe, and another to hold the needle for the IV. Ellie’s current work around is to tape the probe to her left nub, but she’s looking for a solution that provides better stability and looks more professional to reassure her patients. She needs this device to be compatible with two different probe sizes, and it needs to be able to be cleaned using germicide wipes. 
 
-The goal of this project was to design multi-material, print-in-place pliers that can grip and pick up through-hole resistors. The pliers were required to include a flexible spring component that returns them to a resting open position and a rigid component for support. To achieve this, TPU was used for the flexible components, and PLA was used for the rigid components. These two materials have very different surface tensions and mechanical properties, so part geometry was important to make them print-in-place.  
-
-**Print-in-place examples:**  
-[Fidget Cube](https://www.thingiverse.com/thing:230139)  
-[Dragon](https://www.thingiverse.com/thing:6446798)  
-[Ball Bearing](https://www.thingiverse.com/thing:520238) 
+# Design Specifications
+I toyed around with several different ideas for designs but ultimately landed on my final design to make something that was simple, compact, and prioritized stability over unique degrees of freedom. To create good stability for both probe sizes, I decided to design an individual clip for each probe out of TPU 95A. I chose TPU because it would create substantial friction against the probe, and it would be able to flex around it. I then decided that imbedding magnets into the parts would be an easy and quick way to change out the clips. I designed the mount that attaches to Ellie’s wrist with the band so that it has a rim that extends around the clip to prevent the magnetic connection from shearing off. This interface was designed to be square so that the probe orientation could be rotated 90 degrees. The mount also has a curved end that follows the contour of her wrist. I decided to make this component out of Nylon because I wanted to use powder bed fusion to create the part, and it was also a skin-safe and easily cleanable material. I imbedded the magnets into the clips by pausing the filament printer at a specific layer and the resuming to seal them in. Because of the nature of powder printing, this was not possible for the mount, so I designed a magnet access hole it and an additional PLA press fit component to hold the magnet in place. While testing my device using the cast of Ellie’s hand and probe models, I observed that I needed to make the inner surface of the clips have a much more dramatic interference fit than I initially anticipated. When Ellie tested my device, she attached it to her palm instead of her wrist which gave her better mobility control over the probe. The device gave her sturdy control over the probe. 
 
 
-  
-# Demonstration 
-![Pliers GIF](/assets/img/pliers/Pliers_GIF.GIF) 
+# Top-down Modeling
+This device was designed using Top-down or hybrid modeling, which is a CAD technique where individual parts can be designed in a single assembly file. This allows for much quicker component modeling because parts can reference each other without having to derive parameters between different files. It also saves time because components can be changed without having to constantly update the assembly. In this design, I leveraged top-down modeling by creating all of parts for the design in the same file. I imported separate part files for the two probes and Ellie’s hand, but all the custom components were made in Fusion’s hybrid modeling mode. This allowed me to project geometries between different components in a neat and organized way. This was especially helpful when I was designing the PLA p Using top-down modeling also allows for use of an as built joint that defines a components motion constraints by its sketch planes and feature directions. 
 
-
-  
-# Features 
-* **Print-in-Place Multi-Material Design** The pliers were designed with the ability to print all components using a single, multi-material printer in a single print. When printed like this, they can be used without having to assemble any pieces. Despite this, the final version was printed in pieces due to printer constraints. 
-* **Flexible TPU Jaws** The plier jaws are designed to be printed out of flexible TPU 95A. When the trigger is pulled, the jaws bend to a closed position, and when the trigger is released, they return to an open position. Using this approach integrates the spring component needed for the plier to return to open position into the jaw design, while simultaneously providing grip for the jaws.  
-* **PLA Handle and Trigger System** The handle and trigger of the pliers are designed to be printed out of PLA for comfort and stability. The handle includes curved contours to allow for multiple grip preferences. 
-* **Slanted Point for Improved Attack Angle** The tips of the plier’s jaws are tapered upward to all the user to change the attack angle of the jaws while maintaining sufficient surface area contact. The attack angle was increased for the final iteration. 
-* **Circular Dovetail Fastening** The jaws use a circular dovetail shape to fasten to the handle and trigger. This is used because PLA and TPU do not adhere to each other when printed. A smaller version of this feature was printed to test the fit. The final fit used was a clearance fit of 0.2 mm.  
-* **Thicker Jaws for Stability** The jaw thickness was increased from the first iteration of the design to allow for stabler handling of the pliers. This also allows it to pick up objects that are a little larger than resistors as well. 
-
-
-  
-# CAD Model 
-<iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH90d2dQT28d5b6028117c310205d326b193?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"></iframe> 
-
- 
-
-  
-# Specifications 
-
-| Dimension | Value | Unit |
-| ----------- | ----------- | ----------- | 
-|   Plier Height   |    18     |   mm   | 
-|  Jaw Length  |    140    |   mm   | 
-|  Jaw Thickness (outer)  |   8   |   mm   | 
-|  Jaw Thickness (inner)  |   2.4   |   mm   | 
-|   Handle Length   |     160    |    mm    | 
-|    Handle Width    |    70    |   mm   | 
-|    Trigger Inner Diameter    |    38.4    |   mm   | 
-|   Attack Angle   |    30    |    degrees    | 
-
-
-  
-# Print Settings 
-## TPU Components 
-
-| Changed Setting | Value |  Reason for Change|  
-| ----------- | ----------- | ----------- | 
-|   Perimeters   |    3     |   sturdier jaws; stronger dovetail   |  
-|   Infill   |   25%; gyroid     |    default   | 
-|   Speed   |    25 mm/s     |   smoother surface   | 
-|   Nozzle Diameter   |     0.6 mm    |   default   | 
-
-## PLA Components
-
-| Changed Setting | Value |  Reason for Change | 
-| ----------- | ----------- | ----------- | 
-|   Perimeters   |    3     |   default   |  
-|   Infill   |   15%; gyroid     |   default  | 
-|   Speed   |    70 mm/s     |   smoother surface   | 
-|   Nozzle Diameter   |     0.6 mm    |   default   | 
+# Design Limitations
+The major limitations of my design were that mounting it to the wrist doesn’t utilize Ellie’s full range of motion for her nub, doesn’t allow the probe to rotate around its axis, and the clips are susceptible to fail over time because of creep in the TPU. If I had more time and were to continue iterate on the design, I would change the mount to follow the contour of Ellie’s palm more than her wrist, use a thumb screw to assist in securing the probes in the clips to account for any changes in the parts from creep, and use Velcro straps instead of the silicone watch bands to make it quicker to put on (although also harder to clean). Using the thumb screw to attach the probe would allow the design to contain just one clip. Simplifying to a single clip would also make it easier to incorporate a detent wheel that can be concentric with the clip to allow for rotation about the axis of the probe. 
 
 
   
