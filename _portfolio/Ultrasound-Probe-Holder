@@ -1,15 +1,15 @@
 ---
-title: "Print-in-Place Pliers"
-excerpt: "A pair of pliers designed to be printed as one multimaterial file capable of picking up small objects like resistors."
+title: "Ultrasound Probe Holder"
+excerpt: "A device that allows a one handed nurse to easily control an ultrasound probe."
 header:
-  image: /assets/img/pliers/Pliers_Top.JPG
-  teaser: /assets/img/pliers/Pliers_Assembly_Rendering.png
+  image: /assets/img/Ultrasound
+  teaser: /assets/img/Ultrasound
 gallery:
-  - image_path: /assets/img/pliers/Pliers_Closed.JPG
-  - image_path: /assets/img/pliers/Pliers_Jaws.JPG
-  - image_path: /assets/img/pliers/Pliers_Dovetail_It1.JPG
-  - image_path: /assets/img/pliers/Pliers_Dovetail_It2.JPG
-  - image_path: /assets/img/pliers/Pliers_It1.JPG
+  - image_path: /assets/img/Ultrasound
+  - image_path: /assets/img/Ultrasound
+  - image_path: /assets/img/Ultrasound
+  - image_path: /assets/img/Ultrasound
+  - image_path: /assets/img/Ultrasound
 
 # Table of Conents
 toc: true
