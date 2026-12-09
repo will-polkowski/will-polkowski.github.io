@@ -28,8 +28,11 @@ When working with small particles of various sizes, it can often be difficult to
 EPFF is incredibly useful for separating biological particles. This technique is being used to help diagnose cancers like leukemia by separating tumor cells from healthy blood cells. Traditionally, these are separated using a centrifuge or a filter, but these methods have lower separation accuracy, are more time consuming, and rely on a substantial difference in physical properties such as size. However, EPFF can create greater and more consistent separation between particles that are similar in size. Linked below is a 2024 paper on the use of PFF for biological particle separation.
 
 [Biological particle separation techniques based on microfluidics](https://onlinelibrary.wiley.com/doi/full/10.1002/INMD.20240003)
+
 [More on PFF](https://pubs.acs.org/ancham/article/76/18/5465/3446173/Pinched-Flow-Fractionation-Continuous-Size)
+
 [More on EPFF](https://pubs.aip.org/aip/apl/article/93/20/203507/336137/Separation-enhancement-in-pinched-flow)
+
 
 # Design 
 EPFF is largely governed by one main equation. This equation describes how far a particle will be from the side opposite the buffer once it has passed through the snake divider, and to maximize separation, many parameters need to be either maximized or minimized.
