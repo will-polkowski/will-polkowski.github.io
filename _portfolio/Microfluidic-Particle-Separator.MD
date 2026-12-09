@@ -2,8 +2,8 @@
 title: "Microfluidic Particle Separator"
 excerpt: "A microfluidic device that uses enhanced pinch flow to separate particles of different sizes."
 header:
-  image: /assets/img/Pliers_Top.JPG
-  teaser: /assets/img/Pliers_Assembly_Rendering.png
+  image: /assets/img/uFluidic/Casted Device.JPG
+  teaser: /assets/img/uFluidic/CAD_Model.png
 gallery:
   - image_path: /assets/img/Pliers_Closed.JPG
   - image_path: /assets/img/Pliers_Jaws.JPG
@@ -22,6 +22,7 @@ toc_icon: bars
   
 # Introduction 
 When working with small particles of various sizes, it can often be difficult to separate these particles from each other. Pinch flow fractionation (or PFF) is a microfluidic principle that takes advantage of laminar flow to create separation between different sized particles. When a fluid is experiencing laminar flow, the different streams of the fluid don’t mix with each other, and stay is the same relative position, regardless of whether the stream widens or narrows if laminar flow is maintained. PFF uses carefully designed flow paths to leverage these properties of laminar flow to separate particles. PFF devices begin with two laminar flow inlets: one that contains the particles to be separated and one that contains a buffer liquid. These two inlets converge into a narrow pinch section where the laminar flow properties press the particles up against the wall. Once leaving the pinch section, the path instantaneously opens into the much wider broad section, and the particles spread out with the fluid, but maintain their relative positions. Since smaller particles can be pushed closer to the walls than the larger ones, their center of mass is in a higher layer of laminar flow. Because of this, when the broad section is reached, these particles are separated from each other. This separation can be further exaggerated by creating a secondary narrow section and wide section for the particles within the broad section of the device in a process called enhanced pinch flow fractionation (EPFF). This is achieved by using a snake divider in the broad section to split the flow into an enhancing segment and a sink segment.
+
 EPFF is incredibly useful for separating biological particles. This technique is being used to help diagnose cancers like leukemia by separating tumor cells from healthy blood cells. Traditionally, these are separated using a centrifuge or a filter, but these methods have lower separation accuracy, are more time consuming, and rely on a substantial difference in physical properties such as size. However, EPFF can create greater and more consistent separation between particles that are similar in size. Linked below is a 2024 paper on the use of PFF for biological particle separation.
 
 [Biological particle separation techniques based on microfluidics](https://onlinelibrary.wiley.com/doi/full/10.1002/INMD.20240003)
