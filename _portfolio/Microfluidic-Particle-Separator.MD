@@ -45,7 +45,7 @@ The snake was set at the YPFF value that corresponds with a particle with a diam
 
 The width that corresponded to this maximum separation was 11.4 mm. The snake segment was then extended close to the outlets so that the particles wouldn’t revert to their PFF positions, but also not all the way to the outlets so that the pressure could readjust. The thickness of the snake was set at 1 mm. This was risky because typically a 1.5 mm minimum is required between channels for bonding but done anyway in order to achieve more separation between the particles. One critical component to this design is the triple syringe pump that allows for precise volumetric exit flow of the outlets. These outputs were set to correspond to the percentage of total fluid volume that would be exiting through each of the outlets. 
     
-![Testing setup](/assets/img/uFluidic/Full Setup.JPG) *Testing setup*
+![Testing setup](/assets/img/uFluidic/Full%20Setup.JPG) *Testing setup*
 
   
 # Instructions
