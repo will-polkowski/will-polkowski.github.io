@@ -19,8 +19,7 @@ toc_icon: bars
    
 ---
 
-  
-#Background
+# Background
 Ellie is a nurse at Vanderbilt University Medical Center who doesn’t have a left hand, but she hasn’t let that stop her from having a successful nursing career. However, there is one task that has given her some trouble. Nurses can use an ultrasound machine to locate veins when running IVs, and it can make it easier to find a good vein. However, doing this requires one hand to hold the ultrasound probe, and another to hold the needle for the IV. Ellie’s current work around is to tape the probe to her left nub, but she’s looking for a solution that provides better stability and looks more professional to reassure her patients. She needs this device to be compatible with two different probe sizes, and it needs to be able to be cleaned using germicide wipes. 
 
 # Design Specifications
@@ -32,9 +31,8 @@ This device was designed using Top-down or hybrid modeling, which is a CAD techn
 
 # Design Limitations
 The major limitations of my design were that mounting it to the wrist doesn’t utilize Ellie’s full range of motion for her nub, doesn’t allow the probe to rotate around its axis, and the clips are susceptible to fail over time because of creep in the TPU. If I had more time and were to continue iterate on the design, I would change the mount to follow the contour of Ellie’s palm more than her wrist, use a thumb screw to assist in securing the probes in the clips to account for any changes in the parts from creep, and use Velcro straps instead of the silicone watch bands to make it quicker to put on (although also harder to clean). Using the thumb screw to attach the probe would allow the design to contain just one clip. Simplifying to a single clip would also make it easier to incorporate a detent wheel that can be concentric with the clip to allow for rotation about the axis of the probe. 
-
-
   
+
 # Image Gallery 
 
 {% include gallery caption="In order (left to right, top to bottom): Final Iteration Pliers, Final Iteration Jaws, Dovetail Test 1, Dovetail Test 2, and Iteration 1 Pliers" %}
