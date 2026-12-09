@@ -5,11 +5,7 @@ header:
   image: /assets/img/uFluidic/Casted Device.JPG
   teaser: /assets/img/uFluidic/CAD_Model.png
 gallery:
-  - image_path: /assets/img/Pliers_Closed.JPG
-  - image_path: /assets/img/Pliers_Jaws.JPG
-  - image_path: /assets/img/Pliers_Dovetail_It1.JPG
-  - image_path: /assets/img/Pliers_Dovetail_It2.JPG
-  - image_path: /assets/img/Pliers_It1.JPG
+  - image_path:
 
 # Table of Conents
 toc: true
@@ -63,8 +59,5 @@ This device was created by designing a mold out of resin and then using that to 
 This part was modeled using resin printing because they have the narrowest tolerances of any additive manufacturing techniques. Because of how precise all the channel dimensions needed to be for this part to function, this print would not be feasible using other additive manufacturing techniques. It was modeled using parametric modeling so that the particle size ranges could be updated and the model would automatically adjust the snake and outlet locations to accommodate for this, making it easy to redesign. The device could also be scaled up by attaching it to a larger slide. This would allow for an increase in width and length of the broad section which could create greater separation as well. The lower limit on the particle sizes that can be separated using this approach is determined by the resolution of the resin printer. Since more separation occurs with narrower pinch sections and heights, these values should be close to the size of the largest particle. While the resin printer is detailed, it has a minimum z height of 25 microns, and a minimum pixel size (x and y) of 50 microns (although using different slicing settings this can be decreased to 25). Particles that are smaller than this will be harder to separate. 
 
   
-
-  
-# Image Gallery 
-
-{% include gallery caption="" %}
+# Video of Device
+![](/assets/img/uFluidic/Video.mp4)
