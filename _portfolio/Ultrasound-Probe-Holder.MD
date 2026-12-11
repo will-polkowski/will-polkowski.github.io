@@ -2,14 +2,12 @@
 title: "Ultrasound Probe Holder"
 excerpt: "A device that allows a one handed nurse to easily control an ultrasound probe."
 header:
-  image: /assets/img/Ultrasound
-  teaser: /assets/img/Ultrasound
+  image: /assets/img/Ultrasound/On Ellie.JPG
+  teaser: /assets/img/Ultrasound/Rendering.PNG
 gallery:
-  - image_path: /assets/img/Ultrasound
-  - image_path: /assets/img/Ultrasound
-  - image_path: /assets/img/Ultrasound
-  - image_path: /assets/img/Ultrasound
-  - image_path: /assets/img/Ultrasound
+  - image_path: /assets/img/Ultrasound/Ind Parts.JPG
+  - image_path: /assets/img/Ultrasound/Model Front.JPG
+  - image_path: /assets/img/Ultrasound/Model Back.JPG
 
 # Table of Conents
 toc: true
@@ -39,4 +37,4 @@ The major limitations of my design were that mounting it to the wrist doesn’t 
 
 # Image Gallery 
 
-{% include gallery caption="In order (left to right, top to bottom): Final Iteration Pliers, Final Iteration Jaws, Dovetail Test 1, Dovetail Test 2, and Iteration 1 Pliers" %}
+{% include gallery caption="" %}
