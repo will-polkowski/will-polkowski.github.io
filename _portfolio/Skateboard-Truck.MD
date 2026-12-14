@@ -31,13 +31,13 @@ Aluminum AlSi10Mg
 
 | Load Case | Magnitude |  Location |  Rational   |
 | ----------- | ----------- | ----------- | ----------- |
-|   Rider's Weight   |   450N Bearing Load    |   1 at each axle both pointed up   |   Designed for 1200N person with 75% weight evenly distributed on back truck   |
+|   Rider's Weight   |   450 N Bearing Load    |   1 at each axle both pointed up   |   Designed for 1200 N person with 75% weight evenly distributed on back truck   |
 |   Motor Torque   |   8 Nm Moment    |   Face of motor mount   |   Designed to counteract 8 Nm torque of the motor   |
-|   Turning Left   |    350N Bearing Load   |   1 pointed forward on right axle; 1 pointed backward on left axle   |   Represents force required to accelerate the opposite side to make a turn, and the shear experienced by the truck.   | 
-|   Turning Right   |   350N Bearing Load    |    1 pointed forward on left axle; 1 pointed backward on right axle   |  Represents force required to accelerate the opposite side to make a turn, and the shear experienced by the truck.    |
-|  Brake Force   |   450N Bearing Load    |   1 at each axle both pointed forward   |   Represents force experienced on truck during a sudden brake.   |
-|   Motor Weight   |   8.2N Remote Force    |   Rough center of mass of motor pointed down; applied to bottom screw faces   |   Represents the force required to hold up the motor   |
-|   Belt Tension   |   500N Remote Force    |   Rough center of motor pulley pointed towards wheel pulley; Applied to motor mount face   |   Represents the effect on the motor mount from the tension created in both sides of the belt   |
+|   Turning Left   |    350 N Bearing Load   |   1 pointed forward on right axle; 1 pointed backward on left axle   |   Represents force required to accelerate the opposite side to make a turn, and the shear experienced by the truck.   | 
+|   Turning Right   |   350 N Bearing Load    |    1 pointed forward on left axle; 1 pointed backward on right axle   |  Represents force required to accelerate the opposite side to make a turn, and the shear experienced by the truck.    |
+|  Brake Force   |   450 N Bearing Load    |   1 at each axle both pointed forward   |   Represents force experienced on truck during a sudden brake.   |
+|   Motor Weight   |   8.2 N Remote Force    |   Rough center of mass of motor pointed down; applied to bottom screw faces   |   Represents the force required to hold up the motor   |
+|   Belt Tension   |   500 N Remote Force    |   Rough center of motor pulley pointed towards wheel pulley; Applied to motor mount face   |   Represents the effect on the motor mount from the tension created in both sides of the belt   |
 
 
   
