@@ -29,12 +29,15 @@ Aluminum AlSi10Mg
 
 # Table of Forces
 
-| Changed Setting | Value |  Reason for Change | 
-| ----------- | ----------- | ----------- | 
-|   Perimeters   |    3     |   default   |  
-|   Infill   |   15%; gyroid     |   default  | 
-|   Speed   |    70 mm/s     |   smoother surface   | 
-|   Nozzle Diameter   |     0.6 mm    |   default   | 
+| Load Case | Magnitude |  Location |  Rational   |
+| ----------- | ----------- | ----------- | ----------- |
+|   Rider's Weight   |   450N Bearing Load    |   1 at each axle   |   Designed for 1200N person with 75% weight evenly distributed on back truck   |
+|   Motor Torque   |       |      |      |
+|   Turning Left   |       |      |      | 
+|   Turning Right   |       |      |      |
+|  Brake Force   |       |      |      |
+|   Motor Weight   |       |      |      |
+|   Belt Tension   |       |      |      |
 
 
   
