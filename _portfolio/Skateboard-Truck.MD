@@ -2,14 +2,12 @@
 title: "Skateboard Truck"
 excerpt: "An electric skateboard truck created using generative design."
 header:
-  image: /assets/img/generative
+  image: /assets/img/generative/Loaded.PNG
   teaser: /assets/img/generative/Rendering.PNG
 gallery:
-  - image_path: /assets/img/generative
-  - image_path: /assets/img/generative
-  - image_path: /assets/img/generative
-  - image_path: /assets/img/generative
-  - image_path: /assets/img/generative
+  - image_path: /assets/img/generative/Model_on_Table.JPG
+  - image_path: /assets/img/generative/Loaded.PNG
+  - image_path: /assets/img/generative/Rendering.PNG
 
 # Table of Conents
 toc: true
@@ -66,6 +64,12 @@ Generative Design is cool and it can be useful in the right contexts, but it tak
 
 
   
-# Image Gallery 
+# Demonstration
+
+![](/assets/img/generative/Pulley.GIF)
+![](/assets/img/generative/Turning.GIF)
+
+
+# Image Gallery
 
 {% include gallery caption="" %}
