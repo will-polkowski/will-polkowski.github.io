@@ -5,7 +5,7 @@ header:
   image: /assets/img/generative/Loaded.PNG
   teaser: /assets/img/generative/Rendering.PNG
 gallery:
-  - image_path: /assets/img/generative/Model_on_table.JPG
+  - image_path: /assets/img/generative/Model_on_table
   - image_path: /assets/img/generative/Loaded.PNG
   - image_path: /assets/img/generative/Rendering.PNG
 
