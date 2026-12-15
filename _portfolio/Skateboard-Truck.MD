@@ -3,7 +3,7 @@ title: "Skateboard Truck"
 excerpt: "An electric skateboard truck created using generative design."
 header:
   image: /assets/img/generative
-  teaser: /assets/img/generative
+  teaser: /assets/img/generative/Rendering.PNG
 gallery:
   - image_path: /assets/img/generative
   - image_path: /assets/img/generative
