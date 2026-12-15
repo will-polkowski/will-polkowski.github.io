@@ -57,6 +57,8 @@ Aluminum AlSi10Mg
 
 The Steel 17-4 PH and Aluminum AlSi10Mg used in this study were selected because they are compatible with powder bed fusion. The steel is much stronger, but it also heavier than the aluminum. The generative designs for the two materials have nearly identical shapes, however the stress that they experience is very different. In the stress analysis image below, blue represents low stress and green represents medium stress. For this design, the stress was not significant enough such that the aluminum model and the steel model needed to diverge in shape, but as seen below, the aluminum experiences more internal stress than the steel version because it’s weaker. In many cases with generative design, this can lead to an entirely different design shape. I chose to use the steel version of the design to create my powder printed nylon model. 
 
+![](/assets/img/generative/Stress.png)
+
 
 # Critique on Generative Design
 
